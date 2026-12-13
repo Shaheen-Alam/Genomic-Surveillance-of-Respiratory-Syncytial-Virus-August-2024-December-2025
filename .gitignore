@@ -1,0 +1,19 @@
+# Restricted inputs: the surveillance register and the analysis extract hold
+# participant-level records under icddr,b protocols PR-22150 / PR-24122 and are
+# never committed. Only the de-identified file in tables/data/ is public.
+*.sav
+tables/data/master*
+tables/data/analysis*
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.Rhistory
+.RData
+.Rproj.user/
+
+# Windows / macOS folder metadata
+desktop.ini
+Desktop.ini
+Thumbs.db
+.DS_Store

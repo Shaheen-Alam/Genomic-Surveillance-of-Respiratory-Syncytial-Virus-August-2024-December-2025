@@ -1,0 +1,14 @@
+# Both parts of the analysis
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+openpyxl
+pillow>=9.0
+
+# glycosylation/ only
+adjustText>=1.0
+biopython>=1.81
+
+# tables/ only, and only when running from the restricted register
+pyreadstat>=1.2
